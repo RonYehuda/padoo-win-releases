@@ -9,6 +9,7 @@ Padoo Trackpad for Windows lets your own iPhone, running the Padoo app, control 
 - The app announces itself on your local network (Bonjour/mDNS, using this computer's name) so your iPhone can find it.
 - It talks only to iPhones you paired with a QR code, over an encrypted connection on your local network.
 - With DuoLink on, Padoo also receives pointer motion from your phone over Bluetooth. It stays between your phone and this PC.
+- With Padoo 1.7 or later on your phone, this PC also tells the phone how well the connection performs (pauses, delay and lost motion, and whether it is on Wi-Fi or Ethernet). The phone may include this, as ranges, in its own anonymous statistics if you allow them. It never includes the network's name or address.
 - The Microsoft Store version makes no internet connections. The version downloaded from GitHub checks GitHub once a day for a newer version; that request contains no personal data.
 
 ## What stays on your PC
